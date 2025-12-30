@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 I’m currently working on<br>Web & Python/Java projects (AI, full-stack basics)<br><br>🤝 I’m looking to collaborate on<br>Beginner–intermediate web or AI projects<br><br>🧠 I’m looking for help with<br>Backend logic & ML fundamentals<br><br>🌱 I’m currently learning<br>Java,Python ,Databases<br><br>💬 Ask me about<br>Python, AI, web basics<br><br>⚡ Fun fact<br>I prefer understanding logic over copying code
+ I’m currently working on<br>Web & Python/Java projects (AI, full-stack basics)<br><br> I’m looking to collaborate on<br>Beginner–intermediate web or AI projects<br><br> I’m looking for help with<br>Backend logic & ML fundamentals<br><br> I’m currently learning<br>Java,Python ,Databases<br><br> Ask me about<br>Python, AI, web basics<br><br> Fun fact<br>I prefer understanding logic over copying code
 
 
 ## 🌐 Socials:
